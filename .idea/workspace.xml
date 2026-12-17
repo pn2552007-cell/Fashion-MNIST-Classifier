@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6773ab35-514d-429a-a6a4-67577af028bf" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="3" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0130492567132563" />
+      <entry key="MS500" value="1.5562757013375412" />
+      <entry key="S2" value="4.063791419397683" />
+      <entry key="S5" value="8.1408174786127" />
+      <entry key="S10" value="12.001538104855047" />
+      <entry key="S30" value="17.72612334290418" />
+      <entry key="S60" value="20.750397847223873" />
+      <entry key="M2" value="25.43738666903609" />
+      <entry key="M5" value="38.99216829516984" />
+      <entry key="M10" value="57.196587295712014" />
+      <entry key="M15" value="69.41005316023602" />
+      <entry key="M30" value="87.99268625583262" />
+      <entry key="H1" value="100.84895161282775" />
+      <entry key="H2" value="108.45908726078603" />
+      <entry key="H4" value="112.60570819523554" />
+      <entry key="D1" value="116.24974208330158" />
+      <entry key="W1" value="116.89237340598864" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.030580096154182E-91" />
+      <entry key="S2" value="1.791722480460855E-23" />
+      <entry key="S5" value="7.997688188453595E-10" />
+      <entry key="S10" value="3.063582489964543E-5" />
+      <entry key="S30" value="0.0626807254670273" />
+      <entry key="S60" value="0.6436582513935432" />
+      <entry key="M2" value="2.637241199373771" />
+      <entry key="M5" value="7.58746477105864" />
+      <entry key="M10" value="11.738018475006696" />
+      <entry key="M15" value="13.826596405009331" />
+      <entry key="M30" value="16.497503609053414" />
+      <entry key="H1" value="18.124569346500888" />
+      <entry key="H2" value="19.02818307106651" />
+      <entry key="H4" value="19.50514476407664" />
+      <entry key="D1" value="19.916243740865802" />
+      <entry key="W1" value="19.98800295684527" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9189582381142112" />
+      <entry key="MS500" value="1.5229988917398345" />
+      <entry key="S2" value="4.035490971421695" />
+      <entry key="S5" value="8.097893123008404" />
+      <entry key="S10" value="11.927275963382566" />
+      <entry key="S30" value="17.699195592898384" />
+      <entry key="S60" value="21.30607153617143" />
+      <entry key="M2" value="27.97586697881335" />
+      <entry key="M5" value="46.48018218686119" />
+      <entry key="M10" value="68.85253119703329" />
+      <entry key="M15" value="83.16895009417804" />
+      <entry key="M30" value="104.44700300892633" />
+      <entry key="H1" value="118.94881502814421" />
+      <entry key="H2" value="127.47401197563862" />
+      <entry key="H4" value="132.1039791625468" />
+      <entry key="D1" value="136.16480454143328" />
+      <entry key="W1" value="136.88020671236313" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NVDsCau1WMantZU3UNNEcmopGw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.fashion_mnist_cnn_fixed.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="fashion_mnist_cnn_fixed" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="aiml 3" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/fashion_mnist_cnn_fixed.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.fashion_mnist_cnn_fixed" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6773ab35-514d-429a-a6a4-67577af028bf" name="Changes" comment="" />
+      <created>1797323546073</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797323546073</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
